@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "1% left. Tell my charger I waited up. Also, those 14 alarms for "
-    "6:30 tomorrow? None of them are going off."
+    "1% left. Tell my charger I waited up. Those 14 alarms for "
+    "6:30 tomorrow? Not one of them's going off."
 )
 
 
