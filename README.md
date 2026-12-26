@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/andriseptiansss/phone-one-percent-20261226/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 [![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/andriseptiansss/phone-one-percent-20261226/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 
-One last line from a phone at 1 percent: it asks you to tell its charger it waited up, and warns that none of the 14 alarms for 6:30 tomorrow are going off.
+A phone at 1 percent gets one last line: tell its charger it waited up, and don't count on any of those 14 alarms for 6:30 tomorrow.
 
 ## Run it
 
